@@ -1,0 +1,38 @@
+15:36:28.482 [main] INFO  api.testcases.UserTests - ===================creating user================================
+15:36:32.574 [main] INFO  api.testcases.UserTests - ===================created user================================
+15:36:32.588 [main] INFO  api.testcases.UserTests - ===================getting user================================
+15:36:34.288 [main] INFO  api.testcases.UserTests - ===================got the user================================
+15:36:34.292 [main] INFO  api.testcases.UserTests - ===================updating user================================
+15:36:37.602 [main] INFO  api.testcases.UserTests - ===================updated user================================
+15:36:37.609 [main] INFO  api.testcases.UserTests - ===================deleting user================================
+15:36:39.308 [main] INFO  api.testcases.UserTests - ===================deleted user================================
+15:52:29.447 [main] INFO  api.testcases.UserTests - ===================creating user================================
+15:52:33.644 [main] INFO  api.testcases.UserTests - ===================getting user================================
+15:52:35.389 [main] INFO  api.testcases.UserTests - ===================updating user================================
+15:52:38.592 [main] INFO  api.testcases.UserTests - ===================deleting user================================
+15:54:51.682 [main] INFO  api.testcases.UserTests - ===================creating user================================
+15:54:56.724 [main] INFO  api.testcases.UserTests - ===================created user================================
+15:59:16.124 [main] INFO  api.testcases.UserTests2 - ===================creating user================================
+15:59:20.993 [main] INFO  api.testcases.UserTests2 - ===================created user================================
+15:59:21.011 [main] INFO  api.testcases.UserTests2 - ===================getting user================================
+15:59:22.616 [main] INFO  api.testcases.UserTests2 - ===================got the user================================
+15:59:22.620 [main] INFO  api.testcases.UserTests2 - ===================updating user================================
+15:59:25.730 [main] INFO  api.testcases.UserTests2 - ===================updated user================================
+15:59:25.733 [main] INFO  api.testcases.UserTests2 - ===================deleting user================================
+15:59:27.350 [main] INFO  api.testcases.UserTests2 - ===================deleted user================================
+16:05:33.968 [main] INFO  api.testcases.UserTests2 - ===================creating user================================
+16:05:38.535 [main] INFO  api.testcases.UserTests2 - ===================created user================================
+16:05:38.552 [main] INFO  api.testcases.UserTests2 - ===================getting user================================
+16:05:40.213 [main] INFO  api.testcases.UserTests2 - ===================got the user================================
+16:05:40.215 [main] INFO  api.testcases.UserTests2 - ===================updating user================================
+16:05:43.448 [main] INFO  api.testcases.UserTests2 - ===================updated user================================
+16:05:43.450 [main] INFO  api.testcases.UserTests2 - ===================deleting user================================
+16:05:44.965 [main] INFO  api.testcases.UserTests2 - ===================deleted user================================
+16:13:35.975 [main] INFO  api.testcases.UserTests2 - ===================creating user================================
+16:13:40.027 [main] INFO  api.testcases.UserTests2 - ===================created user================================
+16:13:40.041 [main] INFO  api.testcases.UserTests2 - ===================getting user================================
+16:13:41.691 [main] INFO  api.testcases.UserTests2 - ===================got the user================================
+16:13:41.692 [main] INFO  api.testcases.UserTests2 - ===================updating user================================
+16:13:44.847 [main] INFO  api.testcases.UserTests2 - ===================updated user================================
+16:13:44.852 [main] INFO  api.testcases.UserTests2 - ===================deleting user================================
+16:13:46.378 [main] INFO  api.testcases.UserTests2 - ===================deleted user================================
